@@ -12,9 +12,9 @@
     "lighthouse": "node scripts/lighthouse.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@linelab/schema": "workspace:*",
-    "@playwright/test": "1.63.0",
+    "@playwright/test": "1.65.1",
     "lighthouse": "13.6.0"
   }
 }
