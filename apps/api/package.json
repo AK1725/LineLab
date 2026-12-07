@@ -15,7 +15,7 @@
     "test": "vitest run --testTimeout 60000 --hookTimeout 120000"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.7.0",
+    "@anthropic-ai/sdk": "1.17.0",
     "@linelab/agent": "workspace:*",
     "@linelab/component-db": "workspace:*",
     "@linelab/design-core": "workspace:*",
@@ -23,7 +23,7 @@
     "@linelab/schema": "workspace:*",
     "drizzle-orm": "0.45.4",
     "fastify": "5.12.8",
-    "nodemailer": "10.4.0",
+    "nodemailer": "10.6.3",
     "postgres": "3.4.9",
     "zod": "4.6.7"
   },

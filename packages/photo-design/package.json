@@ -25,7 +25,7 @@
     "fixtures:generate": "tsx scripts/make-fixtures.ts && pnpm build && node scripts/render-fixtures.mjs"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.7.0",
+    "@anthropic-ai/sdk": "1.17.0",
     "@linelab/component-db": "workspace:*",
     "@linelab/design-core": "workspace:*",
     "@linelab/schema": "workspace:*",

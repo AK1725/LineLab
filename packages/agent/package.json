@@ -23,7 +23,7 @@
     "inject-bugs": "tsx scripts/inject-bugs.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "1.7.0",
+    "@anthropic-ai/sdk": "1.17.0",
     "@linelab/component-db": "workspace:*",
     "@linelab/design-core": "workspace:*",
     "@linelab/firmware-lint": "workspace:*",
